@@ -1,0 +1,33 @@
+# ETL Pipeline Configuration
+databases:
+  postgres:
+    host: "localhost"
+    port: 5432
+    database: "data_warehouse"
+    user: "admin"
+    password: "password"
+    
+  mongodb:
+    host: "localhost" 
+    port: 27017
+    database: "customer_support"
+    user: "admin"
+    password: "password"
+
+etl:
+  batch_size: 1000
+  max_workers: 4
+  quality_threshold: 80.0
+
+data_sources:
+  ecommerce:
+    path: "./data/raw/ecommerce_transactions.csv"
+    format: "csv"
+    
+  support:
+    path: "./data/raw/customer_support_tickets.json" 
+    format: "json"
+
+logging:
+  level: "INFO"
+  file: "./logs/etl_pipeline.log"

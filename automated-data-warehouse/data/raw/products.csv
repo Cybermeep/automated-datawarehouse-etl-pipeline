@@ -1,0 +1,101 @@
+product_id,name,category,price,cost,supplier,created_date
+1,Electronics Product 1,Electronics,34.76,14.25,"Rodriguez, Figueroa and Sanchez",2024-03-05
+2,Clothing Product 2,Clothing,148.14,50.52,"Garcia, Yang and Gardner",2025-02-18
+3,Sports Product 3,Sports,96.07,45.03,Johnson-Davis,2024-05-16
+4,Electronics Product 4,Electronics,102.76,40.39,"Guzman, Hoffman and Baldwin",2025-05-15
+5,Sports Product 5,Sports,36.27,13.77,"Barnes, Cole and Ramirez",2025-09-23
+6,Sports Product 6,Sports,425.32,204.02,Blake and Sons,2025-05-13
+7,Home & Garden Product 7,Home & Garden,811.34,245.51,Peterson-Moore,2025-07-03
+8,Clothing Product 8,Clothing,701.16,305.78,Garcia-James,2024-08-22
+9,Clothing Product 9,Clothing,223.16,135.1,Munoz-Roman,2025-06-06
+10,Electronics Product 10,Electronics,101.82,34.49,Herrera-Dudley,2024-09-07
+11,Home & Garden Product 11,Home & Garden,607.69,378.5,Arnold Ltd,2025-03-12
+12,Books Product 12,Books,540.87,372.79,Ray-Bush,2023-12-23
+13,Books Product 13,Books,88.01,36.72,"Perez, Roberts and Miller",2024-05-16
+14,Sports Product 14,Sports,886.6,394.23,James Group,2025-03-25
+15,Clothing Product 15,Clothing,707.53,225.23,Martin-Kelly,2025-04-21
+16,Clothing Product 16,Clothing,775.34,538.15,Miles-Sutton,2024-01-12
+17,Clothing Product 17,Clothing,867.82,392.3,"Reid, Ferguson and Sanchez",2024-11-11
+18,Books Product 18,Books,639.33,285.1,Nelson-Schaefer,2025-05-05
+19,Home & Garden Product 19,Home & Garden,361.72,205.48,"Robinson, Nguyen and Tate",2023-12-31
+20,Electronics Product 20,Electronics,613.04,225.88,Underwood LLC,2024-09-24
+21,Clothing Product 21,Clothing,171.77,77.6,Jones-Gentry,2025-01-31
+22,Sports Product 22,Sports,227.42,97.73,"Edwards, Rios and Foster",2025-10-28
+23,Electronics Product 23,Electronics,236.76,74.07,"Ellis, Baker and Wright",2025-01-27
+24,Home & Garden Product 24,Home & Garden,407.15,132.92,"Baker, Richards and Hurst",2024-09-23
+25,Sports Product 25,Sports,877.6,373.74,Robinson-Bright,2024-12-17
+26,Books Product 26,Books,401.68,267.45,Davis-Williams,2024-02-11
+27,Books Product 27,Books,151.44,53.89,Burton Ltd,2024-10-10
+28,Sports Product 28,Sports,543.59,325.5,"Brown, James and Ferrell",2025-01-01
+29,Books Product 29,Books,898.84,413.25,Maddox-Valencia,2023-11-26
+30,Clothing Product 30,Clothing,997.35,354.39,"Le, Maldonado and Herrera",2024-06-12
+31,Books Product 31,Books,100.0,31.88,"Peterson, Carter and Moore",2023-11-20
+32,Electronics Product 32,Electronics,161.31,58.72,"Liu, Baker and Mason",2024-04-04
+33,Books Product 33,Books,600.44,272.54,"Gaines, Harrell and Evans",2025-03-28
+34,Sports Product 34,Sports,996.16,509.68,"Lynch, Hernandez and Farmer",2025-01-09
+35,Sports Product 35,Sports,862.17,262.61,"Sellers, George and Burns",2024-02-12
+36,Electronics Product 36,Electronics,684.89,352.57,Koch-Decker,2024-07-13
+37,Home & Garden Product 37,Home & Garden,770.91,336.17,Brown PLC,2024-01-18
+38,Home & Garden Product 38,Home & Garden,440.42,212.06,Dennis Inc,2025-06-30
+39,Home & Garden Product 39,Home & Garden,972.17,587.95,"Cannon, Anderson and Alvarez",2025-01-18
+40,Sports Product 40,Sports,913.5,592.14,Baker PLC,2024-10-11
+41,Home & Garden Product 41,Home & Garden,843.25,424.21,Hickman Ltd,2025-05-06
+42,Clothing Product 42,Clothing,161.31,97.59,Marquez Group,2025-04-22
+43,Sports Product 43,Sports,953.96,638.17,"Brooks, Lam and Hayes",2024-05-28
+44,Electronics Product 44,Electronics,602.96,298.73,Brown Inc,2025-02-16
+45,Electronics Product 45,Electronics,929.81,605.76,"Hall, Robinson and Jones",2025-03-22
+46,Home & Garden Product 46,Home & Garden,247.06,97.92,Perez Inc,2025-09-15
+47,Sports Product 47,Sports,947.48,316.71,Jones-Young,2025-04-20
+48,Books Product 48,Books,817.86,565.3,Lewis-Anderson,2025-11-13
+49,Sports Product 49,Sports,768.18,269.91,"Johnston, Sanchez and Kennedy",2024-09-29
+50,Books Product 50,Books,947.38,346.79,Davis Ltd,2024-10-17
+51,Sports Product 51,Sports,873.71,409.99,Henderson-Owens,2025-06-06
+52,Clothing Product 52,Clothing,929.62,559.73,Nunez Ltd,2024-02-02
+53,Clothing Product 53,Clothing,715.82,328.99,Powell LLC,2025-07-31
+54,Home & Garden Product 54,Home & Garden,443.72,224.98,Wright and Sons,2025-01-07
+55,Electronics Product 55,Electronics,255.43,83.17,Taylor-White,2024-11-11
+56,Electronics Product 56,Electronics,592.43,232.26,Baxter Inc,2024-10-27
+57,Clothing Product 57,Clothing,17.12,9.98,"Garcia, Pearson and Fernandez",2023-11-29
+58,Electronics Product 58,Electronics,236.65,156.7,House and Sons,2024-03-26
+59,Home & Garden Product 59,Home & Garden,80.15,31.68,Tucker-Lewis,2024-09-24
+60,Books Product 60,Books,222.09,78.38,Martin Inc,2024-09-16
+61,Sports Product 61,Sports,580.45,230.55,House-Glover,2024-06-26
+62,Books Product 62,Books,809.42,304.47,Horton-Cross,2025-07-18
+63,Electronics Product 63,Electronics,662.39,292.59,"Stanley, Tucker and Lee",2024-05-05
+64,Books Product 64,Books,472.35,279.46,Riley PLC,2024-01-04
+65,Electronics Product 65,Electronics,70.01,41.4,"Edwards, Williams and Woods",2025-11-01
+66,Electronics Product 66,Electronics,256.17,96.34,"Moore, Yu and Miller",2024-04-10
+67,Books Product 67,Books,148.78,55.55,Larson Ltd,2025-09-17
+68,Books Product 68,Books,257.31,172.22,Powell PLC,2024-05-27
+69,Books Product 69,Books,809.94,520.29,"Wheeler, Harvey and Barnes",2025-02-13
+70,Electronics Product 70,Electronics,60.08,42.04,"Mills, Donovan and Harris",2025-05-27
+71,Electronics Product 71,Electronics,969.31,649.97,Allen-Foster,2025-04-22
+72,Clothing Product 72,Clothing,174.65,86.32,"Evans, Stewart and Walton",2024-01-13
+73,Clothing Product 73,Clothing,866.0,572.41,Ellis PLC,2024-02-03
+74,Clothing Product 74,Clothing,385.18,267.36,Medina PLC,2024-06-10
+75,Home & Garden Product 75,Home & Garden,927.25,569.38,Mahoney Inc,2025-09-30
+76,Home & Garden Product 76,Home & Garden,428.78,292.83,Wood and Sons,2024-10-23
+77,Sports Product 77,Sports,665.25,329.08,"Warner, Carr and Archer",2025-04-08
+78,Clothing Product 78,Clothing,303.74,208.82,"Smith, Montoya and Evans",2025-04-16
+79,Sports Product 79,Sports,738.38,239.52,Mcmillan and Sons,2024-06-10
+80,Home & Garden Product 80,Home & Garden,66.59,35.54,Preston Ltd,2025-01-20
+81,Sports Product 81,Sports,920.19,471.55,Nelson PLC,2024-04-29
+82,Electronics Product 82,Electronics,961.17,319.15,"Cooper, Watts and Farrell",2024-12-14
+83,Clothing Product 83,Clothing,77.84,25.47,King-Odonnell,2023-12-27
+84,Clothing Product 84,Clothing,409.74,277.25,Walters LLC,2023-12-22
+85,Sports Product 85,Sports,253.75,136.47,Cook and Sons,2025-03-26
+86,Sports Product 86,Sports,91.16,51.32,Martin-Ramos,2025-05-19
+87,Sports Product 87,Sports,527.55,355.51,Hoffman-Rodriguez,2025-10-03
+88,Clothing Product 88,Clothing,673.03,286.49,"Mckee, Gardner and Davenport",2025-02-12
+89,Home & Garden Product 89,Home & Garden,401.83,228.51,"Hernandez, Anderson and Parker",2025-10-16
+90,Home & Garden Product 90,Home & Garden,462.65,310.72,Nolan and Sons,2025-04-30
+91,Electronics Product 91,Electronics,19.22,10.54,Estrada LLC,2025-07-15
+92,Sports Product 92,Sports,996.14,328.03,"Henson, Russell and Oliver",2024-03-17
+93,Clothing Product 93,Clothing,510.83,180.31,Hancock and Sons,2025-10-02
+94,Home & Garden Product 94,Home & Garden,882.06,574.85,Johnson-Doyle,2024-08-02
+95,Home & Garden Product 95,Home & Garden,292.14,138.85,Pham-Shields,2025-08-08
+96,Sports Product 96,Sports,706.5,384.81,Adams Ltd,2024-02-09
+97,Sports Product 97,Sports,17.74,11.12,Brennan-Garrison,2024-05-08
+98,Home & Garden Product 98,Home & Garden,932.44,318.37,Velasquez Group,2024-08-15
+99,Clothing Product 99,Clothing,271.82,178.28,Hoover-Savage,2024-05-09
+100,Sports Product 100,Sports,163.89,67.64,Keller Group,2024-07-29

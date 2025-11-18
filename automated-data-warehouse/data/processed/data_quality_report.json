@@ -1,0 +1,160 @@
+{
+  "generated_at": "2025-11-18T11:36:37.493464",
+  "reports": [
+    {
+      "dataset_name": "ecommerce_transactions",
+      "timestamp": "2025-11-18T11:36:37.393162",
+      "summary": {
+        "total_records": 10000,
+        "total_columns": 10,
+        "quality_score": 100.0
+      },
+      "details": {
+        "completeness": {
+          "missing_values": {
+            "transaction_id": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "customer_id": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "product_id": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "transaction_date": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "quantity": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "unit_price": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "total_amount": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "payment_method": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "status": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            },
+            "shipping_address": {
+              "missing_count": 0,
+              "missing_percent": 0.0
+            }
+          },
+          "completeness_rate": 100.0,
+          "complete_columns": [
+            "transaction_id",
+            "customer_id",
+            "product_id",
+            "transaction_date",
+            "quantity",
+            "unit_price",
+            "total_amount",
+            "payment_method",
+            "status",
+            "shipping_address"
+          ]
+        },
+        "validity": {
+          "invalid_values": {},
+          "data_types": {
+            "transaction_id": "object",
+            "customer_id": "int64",
+            "product_id": "int64",
+            "transaction_date": "datetime64[ns]",
+            "quantity": "int64",
+            "unit_price": "float64",
+            "total_amount": "float64",
+            "payment_method": "object",
+            "status": "object",
+            "shipping_address": "object"
+          },
+          "constraint_violations": {}
+        },
+        "consistency": {
+          "duplicate_records": 0,
+          "unique_values": {
+            "transaction_id": 10000,
+            "customer_id": 500,
+            "product_id": 100,
+            "transaction_date": 9998,
+            "quantity": 5,
+            "unit_price": 99,
+            "total_amount": 495,
+            "payment_method": 4,
+            "status": 4,
+            "shipping_address": 500
+          },
+          "cardinality": {
+            "transaction_id": 1.0,
+            "customer_id": 0.05,
+            "product_id": 0.01,
+            "transaction_date": 0.9998,
+            "quantity": 0.0005,
+            "unit_price": 0.0099,
+            "total_amount": 0.0495,
+            "payment_method": 0.0004,
+            "status": 0.0004,
+            "shipping_address": 0.05
+          }
+        },
+        "outliers": {
+          "columns_analyzed": [
+            "customer_id",
+            "product_id",
+            "quantity",
+            "unit_price",
+            "total_amount"
+          ],
+          "outlier_details": {
+            "customer_id": {
+              "outlier_count": 0,
+              "outlier_percent": 0.0,
+              "lower_bound": -252.5,
+              "upper_bound": 751.5
+            },
+            "product_id": {
+              "outlier_count": 0,
+              "outlier_percent": 0.0,
+              "lower_bound": -49.0,
+              "upper_bound": 151.0
+            },
+            "quantity": {
+              "outlier_count": 0,
+              "outlier_percent": 0.0,
+              "lower_bound": -1.0,
+              "upper_bound": 7.0
+            },
+            "unit_price": {
+              "outlier_count": 0,
+              "outlier_percent": 0.0,
+              "lower_bound": -659.78,
+              "upper_bound": 1694.01
+            },
+            "total_amount": {
+              "outlier_count": 0,
+              "outlier_percent": 0.0,
+              "lower_bound": -2269.0,
+              "upper_bound": 5062.6
+            }
+          }
+        },
+        "patterns": {
+          "numeric_summary": {
+            "customer_id": {
+              "mean": 249.8,
+              "median": 247.0,
+              "std": 144.78,
+              "min": 
